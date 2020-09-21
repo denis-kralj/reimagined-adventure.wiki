@@ -1,4 +1,4 @@
-* htpps://gafferongames.com/categories/game-networking/
+* https://gafferongames.com/categories/game-networking/
 * https://w3c.github.io/webrtc-pc/
 * https://technology.riotgames.com/news/fixing-internet-real-time-applications-part-i
 * https://technology.riotgames.com/news/fixing-internet-real-time-applications-part-ii
