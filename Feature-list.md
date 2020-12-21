@@ -21,3 +21,10 @@
 - Order tracker
 - rich text chat/emoji support
 - dice template engine (templates for formulas, addition as a minimum with support for constants)
+
+## Future/Not in any timeline
+
+- User registration and identification
+- Order tracker
+- rich text chat/emoji support
+- dice template engine (templates for formulas, addition as a minimum with support for constants)
