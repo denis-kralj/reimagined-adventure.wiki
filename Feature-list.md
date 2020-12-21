@@ -2,11 +2,12 @@
 
 ## Prototype 0
 
+- one public session
 - choose color and player name
 - main window with chat and your tabletop
 - plain text chat
-- ability to create/view/edit/delete plain text documents
-- one public session
+- ability to create/view/edit/delete plain text documents on your tabletop
+- ability of a player to give view access to his documents to other participants in session
 
 ## Prototype 1
 
