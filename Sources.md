@@ -16,3 +16,6 @@
 - [SignalR](https://dotnet.microsoft.com/apps/aspnet/signalr) from .net folks
 - [socket.io](https://socket.io/), node as server and js client api
 - [On MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
+
+### Considerations from SO
+[WebSocket <-> socket.io relation](https://stackoverflow.com/questions/10112178/differences-between-socket-io-and-websockets)
