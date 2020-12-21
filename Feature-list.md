@@ -1,8 +1,23 @@
-Below is an initial list of features, in no particular order. Ideally these features should be broken down into at least notes that should then be the basis for issues that will drive the actual work.
+# Chronological feature list
 
-* User registration and identification
-* Session view
-* Chat
-* Dice roller
-* Note keeping for participants (text, drawing,shapes)
-* Order tracker
+## Prototype 0
+
+- choose color and player name
+- main window with chat and your tabletop
+- plain text chat
+- ability to create/view/edit/delete plain text documents
+- one public session
+
+## Prototype 1
+
+- ability to upload pictures
+- voice and audio
+- sessions (app will now be able to host many)
+- basic dice rolling (dice identification and quantity)
+
+## Future/Not in any timeline
+
+- User registration and identification
+- Order tracker
+- rich text chat/emoji support
+- dice template engine (templates for formulas, addition as a minimum with support for constants)
