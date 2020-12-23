@@ -4,10 +4,14 @@
 
 - one public session
 - choose color and player name
-- main window with chat and your tabletop
-- plain text chat
-- ability to create/view/edit/delete plain text documents on your tabletop
+- ability to create/view/edit/delete plain text documents you own
 - ability of a player to give view access to his documents to other participants in session
+- onboarding quick and painless
+- live and unobtrusive state save
+- main window with:
+  - plain text chat
+  - tabletop with your documents
+  - view of other documents others have shared with you
 
 ## Prototype 1
 
@@ -15,10 +19,17 @@
 - voice and audio
 - sessions (app will now be able to host many)
 - basic dice rolling (dice identification and quantity)
+- automated testing
+- automated deployment
 
 ## Future/Not in any timeline
 
 - User registration and identification
 - Order tracker
 - rich text chat/emoji support
+- grid and tokens
 - dice template engine (templates for formulas, addition as a minimum with support for constants)
+- ability to import ruleset (dependent on building a system that can aggregate a ruleset to an importable entity)
+- ability to create ruleset and share it
+- ability to measure performance of the application
+- ability to store session information serverside to not depend on client local storage
