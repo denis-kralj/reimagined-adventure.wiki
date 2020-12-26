@@ -3,7 +3,6 @@
 ### General
 - [Homepage](https://webrtc.org/), contains samples and get started guide
 - [On MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)
-- Interesting article on [how to setup reliability and congestion avoidance via UDP](https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/), might be useful as an idea.
 - [WebRTC W3C documentation on the APIs provided](https://w3c.github.io/webrtc-pc/)
 - [Choosing WebRTC tooling](https://bloggeek.me/choosing-webrtc-open-source-media-server/)
 
@@ -19,3 +18,7 @@
 
 ### Considerations from SO
 [WebSocket <-> socket.io relation](https://stackoverflow.com/questions/10112178/differences-between-socket-io-and-websockets)
+
+## Other
+
+- Interesting article on [how to setup reliability and congestion avoidance via UDP](https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/), might be useful as an idea.
