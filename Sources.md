@@ -5,6 +5,7 @@
 - [On MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API)
 - [WebRTC W3C documentation on the APIs provided](https://w3c.github.io/webrtc-pc/)
 - [Choosing WebRTC tooling](https://bloggeek.me/choosing-webrtc-open-source-media-server/)
+- [Signaling and video calling in depth](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Signaling_and_video_calling)
 
 ### Considerations from SO
 - [Supporting stuff needed around WebRTC](https://stackoverflow.com/questions/23715773/is-stun-server-absolutely-necessary-for-webrtc-when-i-have-a-socket-io-based-sig)
