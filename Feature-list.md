@@ -33,3 +33,4 @@
 - ability to create ruleset and share it
 - ability to measure performance of the application
 - ability to store session information serverside to not depend on client local storage
+- mobile companion app (can have its own project, this bullet point is actually a huge set of features)
