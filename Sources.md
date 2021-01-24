@@ -28,3 +28,4 @@
 - [Clean architecture repository](https://github.com/jasontaylordev/CleanArchitecture)
 - [Markdig for converting markdown to HTML](https://github.com/xoofx/markdig)
 - [unit testing Blazor components with bUnit](https://github.com/egil/bUnit)
+- [UI components](https://github.com/SamProf/MatBlazor)
