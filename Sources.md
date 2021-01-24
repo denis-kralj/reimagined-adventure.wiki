@@ -27,3 +27,4 @@
 - [Libraries and Components designed for Microsoft's Blazor Framework](https://github.com/Blazored)
 - [Clean architecture repository](https://github.com/jasontaylordev/CleanArchitecture)
 - [Markdig for converting markdown to HTML](https://github.com/xoofx/markdig)
+- [unit testing Blazor components with bUnit](https://github.com/egil/bUnit)
