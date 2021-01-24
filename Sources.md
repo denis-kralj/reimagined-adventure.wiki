@@ -25,3 +25,4 @@
 
 - Interesting article on [how to setup reliability and congestion avoidance via UDP](https://gafferongames.com/post/reliability_ordering_and_congestion_avoidance_over_udp/), might be useful as an idea.
 - [Libraries and Components designed for Microsoft's Blazor Framework](https://github.com/Blazored)
+- [Clean architecture repository](https://github.com/jasontaylordev/CleanArchitecture)
